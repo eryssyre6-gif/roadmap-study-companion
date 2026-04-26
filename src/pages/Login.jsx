@@ -149,7 +149,7 @@ export default function Login() {
           <a href="#terms">Terms of Service</a>
           <a href="#help">Help Center</a>
         </div>
-        <p className="copyright">© 2024 Data Analyst Journey</p>
+        <p className="copyright">© 2026 Data Analyst Journey</p>
       </footer>
     </div>
   );
