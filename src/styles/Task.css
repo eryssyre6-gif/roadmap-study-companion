@@ -1,0 +1,128 @@
+:root {
+  --primary-teal: #16A085;
+  --bg: #F7FBFC;
+  --card: #FFFFFF;
+  --border: #E6EDF0;
+  --text: #132B34;
+  --muted: #60707A;
+}
+
+.task-page {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.task-main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 24px 64px;
+}
+
+.task-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  padding: 32px;
+  box-shadow: 0 16px 40px rgba(17, 36, 48, 0.06);
+}
+
+.task-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.task-header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: var(--text);
+}
+
+.task-status {
+  font-size: 14px;
+  color: var(--primary-teal);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.task-body p {
+  color: var(--muted);
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.start-button,
+.complete-button {
+  border: none;
+  border-radius: 16px;
+  padding: 14px 22px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.start-button {
+  background: linear-gradient(135deg, #F2F7F8 0%, #E3F2FD 100%);
+  color: var(--primary-teal);
+  border: 1px solid rgba(22, 160, 133, 0.16);
+  transition: all 0.2s ease;
+}
+
+.start-button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #E3EEF2 0%, #D3E8FA 100%);
+  border-color: var(--primary-teal);
+}
+
+.start-button:disabled {
+  background: #E0E0E0;
+  color: #999;
+  cursor: not-allowed;
+  border: 1px solid #CCC;
+  opacity: 0.6;
+}
+
+.complete-button {
+  background: linear-gradient(135deg, var(--primary-teal) 0%, #0F7D70 100%);
+  color: white;
+}
+
+.task-footer {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.task-footer div {
+  flex: 1;
+  min-width: 220px;
+  background: #F8FCFD;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 18px;
+}
+
+.task-footer div h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  color: var(--text);
+}
+
+.task-footer div p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+  .task-main {
+    padding: 24px 16px 48px;
+  }
+
+  .task-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

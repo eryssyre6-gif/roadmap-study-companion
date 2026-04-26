@@ -1,0 +1,290 @@
+:root {
+  --primary-teal: #16A085;
+  --primary-dark-teal: #0F7D70;
+  --bg: #F7FBFC;
+  --card: #FFFFFF;
+  --border: #DDE9EB;
+  --text: #12343D;
+  --muted: #55686F;
+  --success: #28A745;
+  --warning: #FFC107;
+  --danger: #DC3545;
+}
+
+.project-detail-page {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.project-detail-main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 32px 24px 64px;
+}
+
+.project-hero {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 32px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.project-meta {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.difficulty-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.difficulty-badge.beginner {
+  background: #D4EDDA;
+  color: #155724;
+}
+
+.difficulty-badge.intermediate {
+  background: #FFF3CD;
+  color: #856404;
+}
+
+.difficulty-badge.advanced {
+  background: #F8D7DA;
+  color: #721C24;
+}
+
+.duration-badge {
+  padding: 6px 12px;
+  background: var(--primary-teal);
+  color: white;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.source-badge {
+  padding: 6px 12px;
+  background: #DCF8EF;
+  color: #0f766e;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.project-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0 0 16px;
+  line-height: 1.2;
+}
+
+.project-description {
+  font-size: 18px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.project-details {
+  display: grid;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.detail-card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.detail-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0 0 16px;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-chip {
+  padding: 8px 16px;
+  background: var(--primary-teal);
+  color: white;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.dataset-info {
+  display: grid;
+  gap: 8px;
+}
+
+.dataset-type,
+.dataset-note {
+  font-size: 16px;
+  color: var(--muted);
+}
+
+.dataset-type strong,
+.dataset-note strong {
+  color: var(--text);
+}
+
+.project-overview {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.project-overview ul {
+  margin: 16px 0 0;
+  padding-left: 20px;
+}
+
+.project-overview li {
+  margin-bottom: 8px;
+}
+
+.project-actions {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 140px;
+}
+
+.btn-primary {
+  background: var(--primary-teal);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark-teal);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background: white;
+  color: var(--text);
+  border: 2px solid var(--border);
+}
+
+.btn-secondary:hover {
+  background: var(--bg);
+  border-color: var(--primary-teal);
+}
+
+.project-tips {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.project-tips h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0 0 20px;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.tip-card {
+  padding: 20px;
+  background: var(--bg);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.tip-card h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0 0 8px;
+}
+
+.tip-card p {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.error-message {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.error-message h2 {
+  font-size: 24px;
+  color: var(--text);
+  margin: 0 0 16px;
+}
+
+.error-message p {
+  font-size: 16px;
+  color: var(--muted);
+  margin: 0 0 24px;
+}
+
+@media (max-width: 600px) {
+  .project-detail-main {
+    padding: 24px 16px 48px;
+  }
+
+  .project-hero {
+    padding: 24px;
+  }
+
+  .project-title {
+    font-size: 24px;
+  }
+
+  .project-description {
+    font-size: 16px;
+  }
+
+  .project-actions {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .tips-grid {
+    grid-template-columns: 1fr;
+  }
+}
